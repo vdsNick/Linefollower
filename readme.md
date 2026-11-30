@@ -30,7 +30,7 @@ Autonome linefollower robot - syntheseproject HOGENT - **plan B**: een robot opg
 |---|---|---|
 | [mainLineFollower3.stl](technische%20tekeningen/mechanisch/mainLineFollower3.stl) | 60 x 104 x 4 | bodemplaat, het chassis van de robot |
 | [BOLLROL3.stl](technische%20tekeningen/mechanisch/BOLLROL3.stl) | 21 x 38 x 13 | houder voor de ball caster |
-| [testbat.stl](technische%20tekeningen/mechanisch/testbat.stl) | in het bestand 830 x 370 x 430 | test voor de batterijhouder. De afmetingen in het bestand zijn vermoedelijk een factor 10 te groot (dan 83 x 37 x 43 mm). Controleer de schaal voor het slicen. |
+| [testbat.stl](technische%20tekeningen/mechanisch/testbat.stl) | in het bestand 83 x 37 x 43 | test voor de batterijhouder.
 
 De afmetingen zijn berekend uit de STL-bestanden. De cel (21 x 70 mm) ligt in de lengterichting van de plaat (104 mm lang, 60 mm breed).
 
@@ -42,7 +42,7 @@ De N20 motor is een 6V-versie van 800 rpm. De robot werkt op 1S (3,0 .. 4,2 V), 
 
 | spanning op de motor | toerental (schatting) | snelheid |
 |---|---|---|
-| 6,0 V (nominaal) | 800 rpm | 1,42 m/s |
+| 6,0 V (nominaal) | 1000 rpm | 1,42 m/s |
 | 4,2 V (cel vol) | ± 560 rpm | ± 1,0 m/s |
 | 3,6 V (nominaal van de cel) | ± 480 rpm | ± 0,85 m/s |
 
