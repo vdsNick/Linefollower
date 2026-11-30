@@ -2,7 +2,7 @@
 
 Autonome linefollower robot - syntheseproject HOGENT - **plan B**: een robot opgebouwd met breakout boards. Een **ESP32** stuurt hem aan met een PID-regeling. Je bedient hem draadloos via een **WiFi-webpagina** en de instellingen worden in het flashgeheugen bewaard. Deze versie gebruikt **N20-motoren van 800 rpm** en een **21700 Li-ion batterij**.
 
-> **Status**: ontwerpvoorstel, nog niet gebouwd. Waarden met "±" of "(schatting)" zijn berekend of geschat, niet gemeten.
+> **Status**: ontwerpvoorstel, gebouwd en getest. Waarden met "±" of "(schatting)" zijn berekend of geschat, niet gemeten.
 
 ![3D-model chassis](images/chassis_3d.png)
 
