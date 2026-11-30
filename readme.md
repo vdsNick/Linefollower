@@ -12,13 +12,23 @@ Autonome linefollower robot - syntheseproject HOGENT - **plan B**: een robot opg
 | **motors** | 2x N20 micro metal gear motor 6V, **800 rpm** |
 | **h-bridge** | DRV8833 breakout (dubbele mosfet h-brug, VM 2,7 .. 10,8 V), pwm 20 kHz |
 | **sensors** | Yahboom 8-kanaals IR lijnsensor, analoge waardes via UART (8 x 0..4095) |
-| **batteries** | 1x **21700 Li-ion cel** 3,6 V (± 4000 .. 5000 mAh) in batterijhouder, MT3608 step-up naar 5 V, TP4056 lader (USB-C) |
+| **batteries** | 1x **21700 Li-ion cel** 3,6 V (4000 mAh) in batterijhouder, MT3608 step-up naar 5 V, TP4056 lader (USB-C) |
 | **wireless communication** | WiFi access point "LineFollower" + webpagina met websocket (http://192.168.4.1) |
-| **chassis** | 3D-geprinte bodemplaat (ontwerp nog te maken) |
+| **chassis** | 3D-geprinte bodemplaat **60 x 104 x 4 mm** ([mainLineFollower3.stl](technische%20tekeningen/mechanisch/mainLineFollower3.stl)) met bal-roller ([BOLLROL3.stl](technische%20tekeningen/mechanisch/BOLLROL3.stl)) |
 | **distance sensor - motors** | ± 80 mm (streefwaarde, richtlijn leerpad 8 .. 12 cm) |
 | **weight** | ± 190 g (schatting, de 21700 cel weegt zelf ± 70 g) |
 | **speed** | *in te vullen na de test* (minimum 0,5 m/s, theoretisch maximum zie hieronder) |
-| **kostprijs** | *te bepalen*, zie [bill of materials](bill%20of%20materials/readme.md) |
+| **kostprijs** | ± € 48 (richtprijs incl. btw, zonder verzending), zie [bill of materials](bill%20of%20materials/readme.md) |
+
+## chassis (3D print)
+
+| bestand | afmetingen (mm) | functie |
+|---|---|---|
+| [mainLineFollower3.stl](technische%20tekeningen/mechanisch/mainLineFollower3.stl) | 60 x 104 x 4 | bodemplaat, het chassis van de robot |
+| [BOLLROL3.stl](technische%20tekeningen/mechanisch/BOLLROL3.stl) | 21 x 38 x 13 | houder voor de ball caster |
+| [testbat.stl](technische%20tekeningen/mechanisch/testbat.stl) | in het bestand 830 x 370 x 430 | test voor de batterijhouder. De afmetingen in het bestand zijn vermoedelijk een factor 10 te groot (dan 83 x 37 x 43 mm). Controleer de schaal voor het slicen. |
+
+De afmetingen zijn berekend uit de STL-bestanden. De cel (21 x 70 mm) ligt in de lengterichting van de plaat (104 mm lang, 60 mm breed).
 
 ## motoren en snelheid (berekening)
 
@@ -36,11 +46,11 @@ De echte snelheid ligt lager door belasting en wrijving. Meten met de eerste tes
 
 | punt | keuze |
 |---|---|
-| cel | 21700 Li-ion, bij voorkeur **met beveiliging** (PCB) of een extra DW01-beveiligingsprint |
-| houder | 1x 21700 batterijhouder met draden |
-| laden | TP4056 module via USB-C (1 A is ruim in orde voor een cel van 4000 mAh of meer) |
+| cel | 21700 Li-ion zonder beveiliging, 4000 mAh (past in de houder) |
+| houder | 1x 21700 batterijhouder, pinnen waar je draden aan soldeert |
+| laden en beveiliging | TP4056 module met protection circuit via USB-C (1 A is ruim in orde voor een cel van 4000 mAh) |
 | spanning | 3,0 .. 4,2 V, motoren rechtstreeks uit de cel via de DRV8833, 5 V voor ESP32 en sensor via de MT3608 |
-| afmetingen | 21 mm diameter x 70 mm lang, past op de bodemplaat (breedte 96 mm) |
+| afmetingen | 21 mm diameter x 70 mm lang |
 
 Laad nooit onbewaakt op en ontlaad niet onder 3,0 V.
 
@@ -64,7 +74,7 @@ Regel de MT3608 af op 5,0 V voordat je de ESP32 aansluit. Controleer of de senso
 | map | inhoud |
 |---|---|
 | [bill of materials](bill%20of%20materials) | alle onderdelen, aantallen en prijzen |
-| [technische tekeningen](technische%20tekeningen) | elektronisch schema en mechanische tekeningen |
+| [technische tekeningen](technische%20tekeningen) | 3D-modellen (STL), elektronisch schema en mechanische tekeningen |
 | [code](code) | proof of concepts, basisprogramma en finale code |
 | [instructable](instructable) | stappenplan om de robot na te bouwen |
 | [gebruiksaanwijzing](gebruiksaanwijzing) | gebruik, kalibratie en tunen |
