@@ -17,7 +17,7 @@ print [mainLineFollower3.stl](../technische%20tekeningen/mechanisch/mainLineFoll
 verwijder de printresten en ruim de gaten Ø3 mm uit met een boortje
 
 ### stap 5
-leg alle onderdelen op de plaat volgens de mechanische tekening (ESP32 midden, DRV8833 + MT3608 achteraan, sensor onder de sensorbalk) en controleer of alles past
+leg alle onderdelen op de plaat volgens de mechanische tekening (ESP32 midden, DRV8833 + de twee MT3608 achteraan, sensor onder de sensorbalk) en controleer of alles past
 
 ### stap 6
 soldeer 2 draden (± 6 cm) aan de aansluitingen van elke N20 motor
@@ -35,28 +35,28 @@ monteer de Yahboom-sensor onder de **sensorbalk** met M3 afstandhouders, sensore
 soldeer female pin headers voor de ESP32 DevKit en de DRV8833 op een stukje gaatjesprint en schroef / lijm die op de plaat op de geschetste posities (M3, of dubbelzijdige foam tape)
 
 ### stap 11
-sluit de MT3608 aan op een labovoeding of op de 21700-cel, meet de uitgang en draai aan de potmeter tot **5,0V** (dit **vóór** je de ESP32 aansluit!)
+sluit step-up A (MT3608) aan op een labovoeding of op de 21700-cel, meet de uitgang en draai aan de potmeter tot **5,0V** (dit **vóór** je de ESP32 aansluit!). Doe hetzelfde met step-up B, maar regel die af op **6,0V** (dit **vóór** je de DRV8833 aansluit!)
 
 ### stap 12
-soldeer SW1, D1 + R1, C1 en C2 op de kleine gaatjesprint (voedingsverdeling) en bevestig de TP4056 en de MT3608 achteraan op de plaat (let op: polariteit van C1 en D1)
+soldeer SW1 en C1 (470 uF) op de kleine gaatjesprint (voedingsverdeling) en bevestig de twee MT3608 achteraan op de plaat (let op: polariteit van C1)
 
 ### stap 13
-soldeer draden aan de pinnen van de 21700-batterijhouder: plus → BAT+ (TP4056 B+ en SW1), min → GND (TP4056 B-)
+soldeer draden aan de pinnen van de 21700-batterijhouder: plus → SW1, min → GND
 
 ### stap 14
-leg de **vermogendraden** aan: SW1 → VBAT → DRV8833 VM en MT3608 VIN+, GND-rail naar alle GND's; zo kort mogelijk
+leg de **vermogendraden** aan: SW1 → VBAT → step-up A IN+ en step-up B IN+; step-up B OUT+ → DRV8833 VM (C1 er vlak bij naar GND); GND-rail naar alle GND's (ESP32 GND1, niet GND2 of GND3); zo kort mogelijk
 
 ### stap 15
-leg de 5V-draden aan: MT3608 VOUT+ → ESP32 VIN, sensor 5V, R1 (power led)
+leg de 5V-draden aan: step-up A OUT+ → ESP32 VIN (EXT_5V) en sensor 5V
 
 ### stap 16
 verbind de motordraden: linker motor → AOUT1/AOUT2, rechter motor → BOUT1/BOUT2
 
 ### stap 17
-leg de **signaaldraden** aan volgens het [aansluitschema](../technische%20tekeningen/elektronisch/readme.md#aansluitingen): GPIO26/27/25/33 → AIN1/AIN2/BIN1/BIN2, ESP32 3V3 → DRV8833 nSLEEP, sensor TX → GPIO16, GPIO17 → sensor RX
+leg de **signaaldraden** aan volgens het [aansluitschema](../technische%20tekeningen/elektronisch/readme.md#aansluitingen): GPIO26/27/25/33 → AIN1/AIN2/BIN1/BIN2, sensor TX → GPIO16, GPIO17 → sensor RX. Laat nSLEEP en nFAULT van de DRV8833 onaangesloten
 
 ### stap 18
-controleer met de multimeter (zonder batterij, zonder breakout boards): **geen kortsluiting tussen VBAT en GND, +5V en GND, +3V3 en GND en tussen VBAT en +5V**
+controleer met de multimeter (zonder batterij, zonder breakout boards): **geen kortsluiting tussen VBAT en GND, +5V en GND, VM en GND, +3V3 en GND en tussen VBAT, +5V en VM onderling**
 
 ### stap 19
 plug de ESP32 DevKit en de DRV8833 in hun headers (let op de oriëntatie) en plaats de 21700-houder met de cel in de lengterichting net voor de wielas (bevestig hem met schroeven of klittenband, geen hotglue)
