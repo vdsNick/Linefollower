@@ -6,16 +6,17 @@ minimale hard- & software + stappenplan dat aantoont dat 2 motoren onafhankelijk
 
 ```
      21700 1S 3,6V
-       +  ── SW1 ──┬── C1 100µF ──┬── GND
-                   ├── C2 100nF ──┘
-                   └── VM  ┌──────────┐
- ESP32 DevKit              │ DRV8833  │ AOUT1 ── M1 (links)
-   3V3    ──────── nSLEEP  │          │ AOUT2 ──┘
-   GPIO26 ──────── AIN1    │          │
-   GPIO27 ──────── AIN2    │          │ BOUT1 ── M2 (rechts)
-   GPIO25 ──────── BIN1    │          │ BOUT2 ──┘
-   GPIO33 ──────── BIN2    │          │
-   GND    ──────── GND     └──────────┘
+       +  ── SW1 ── step-up B (MT3608, 6,0 V)
+                      OUT+ ──┬── C1 470µF ── GND
+                             └── VM  ┌──────────┐
+ ESP32 DevKit                        │ DRV8833  │ AOUT1 ── M1 (links)
+   GPIO26 ──────── AIN1              │          │ AOUT2 ──┘
+   GPIO27 ──────── AIN2              │          │
+   GPIO25 ──────── BIN1              │          │ BOUT1 ── M2 (rechts)
+   GPIO33 ──────── BIN2              │          │ BOUT2 ──┘
+   GND    ──────── GND               └──────────┘
+
+ nSLEEP en nFAULT van de DRV8833: niet aangesloten
 ```
 
 Aansturing DRV8833 (per motor), pwm 20 kHz, 8 bit (0..255) via de LEDC-peripheral van de ESP32:
