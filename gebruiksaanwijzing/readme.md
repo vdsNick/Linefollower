@@ -1,15 +1,15 @@
 # Gebruiksaanwijzing
 
 ### opladen / vervangen batterijen
-* De robot werkt op een **21700 Li-ion cel 3,6V 4000 mAh** in een batterijhouder (zonder beveiliging, de beveiliging zit in de TP4056-module).
-* **Opladen**: steek een USB-C kabel in de TP4056-lader achteraan op de robot. Rode led = bezig met laden, blauwe/groene led = vol (4,2V). Dat kan met SW1 aan of uit. Laad nooit onbewaakt op.
+* De robot werkt op een **21700 Li-ion cel 3,6V 4000 mAh** in een batterijhouder (zonder beveiliging of lader in de robot).
+* **Opladen**: zet SW1 uit, neem de cel uit de houder en laad hem op met een geschikte lipo-lader (Li-ion). Er zit geen lader in de robot.
 * **Vervangen**: zet SW1 uit, neem de cel uit de houder en plaats een nieuwe cel. Let op de **polariteit**: plus naar de plus-kant van de houder.
-* Laad op wanneer de robot merkbaar trager wordt of als de cel onder **3,5V** komt. Onder 3,0V schakelt de beveiliging van de TP4056-module de cel af.
-* Een volle batterij (4,2V) rijdt sneller dan een halfvolle (3,7V). Tune en meet daarom altijd met een **volle** batterij.
+* De batterij gaat lang genoeg mee en het is duidelijk zichtbaar wanneer ze te plat raakt. De cel raakt zeer moeilijk beschadigd.
+* Step-up B houdt de motorspanning op 6,0 V, zodat de snelheid nauwelijks afhangt van de ladingstoestand van de cel. Tune en meet toch best met een volle batterij.
 
 ### draadloze communicatie
 #### verbinding maken
-1. Zet de robot aan met SW1: de groene power led brandt.
+1. Zet de robot aan met SW1..
 2. Verbind laptop of smartphone met de WiFi **LineFollower**, wachtwoord **12345678**.
 3. Surf naar **http://192.168.4.1**. Rechtsboven verschijnt *verbonden* (groen).
 4. Je laptop / gsm heeft zolang geen internet. Dat is normaal (de robot is zelf het access point).
@@ -92,4 +92,4 @@ Werk in deze volgorde. Prioriteit 1 = **3 toeren zonder fouten**, daarna pas sne
 * Eén druk = start, nog een druk = stop. Hij werkt via een hardware interrupt en reageert dus meteen, ook als de robot via WiFi gestart werd.
 * De **blauwe led** op de ESP32 brandt zolang de robot rijdt.
 * **Niet indrukken tijdens het aanzetten**: dan start de ESP32 in downloadmodus. Zet de robot dan uit en weer aan.
-* **SW1** (schuifschakelaar achteraan) = power on/off. De groene led D1 brandt als de robot aan staat.
+* **SW1** (schuifschakelaar achteraan) = power on/off.
