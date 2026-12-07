@@ -101,4 +101,4 @@ plaats de robot op het parcours en druk op **START** (of op de BOOT-knop)
 tune de parameters volgens de [gebruiksaanwijzing](../gebruiksaanwijzing/readme.md#tunen-snel-en-betrouwbaar) en klik **Opslaan in robot**
 
 ### stap 33
-monteer de spoiler 🏁
+monteer de spoiler
