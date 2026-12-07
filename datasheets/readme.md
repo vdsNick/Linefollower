@@ -8,7 +8,7 @@ datasheets of the components used in this project
 | DRV8833 | [DRV8833.pdf](DRV8833.pdf) | [Texas Instruments](https://www.ti.com/lit/ds/symlink/drv8833.pdf) |
 | MT3608 (step-up) | [MT3608.pdf](MT3608.pdf) | [Olimex](https://www.olimex.com/Products/Breadboarding/BB-PWR-3608/resources/MT3608.pdf) |
 | Yahboom 8-kanaals lijnsensor | - | [Yahboom](https://category.yahboom.net/search?q=8-channel+line+tracking) (handleiding + UART-protocol op de productpagina) |
-| EVE INR21700-40P | spanning / capaciteit | 2,5..4,2V, 4000 mAh | de batterij gaat lang genoeg mee en het is duidelijk zichtbaar wanneer ze te plat raakt |
+| EVE INR21700-40P (21700 cel) | - | [nkon productpagina](https://www.nkon.nl/rechargeable/li-ion/eve-inr21700-40p-4000mah-50a.html) |
 | N20 gear motor | - | [Pololu micro metal gearmotors (N20 formaat)](https://www.pololu.com/category/60/micro-metal-gearmotors) |
 
 ### belangrijkste waardes (gecontroleerd voor dit ontwerp)
