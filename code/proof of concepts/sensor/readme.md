@@ -6,7 +6,7 @@ minimale hard- en software die aantoont dat minimaal 6 sensoren onafhankelijk va
 
 ```
  ESP32 DevKit                Yahboom 8-kanaals sensor
-   5V (MT3608)  ──────────── 5V
+   5V (step-up A)  ──────────── 5V
    GND          ──────────── GND
    GPIO16 (RX2) ──────────── TX
    GPIO17 (TX2) ──────────── RX
