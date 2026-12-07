@@ -38,4 +38,4 @@
 * **GPIO0** is een strapping pin: de knop mag niet ingedrukt zijn tijdens het opstarten (anders gaat de ESP32 in downloadmodus).
 * GPIO25, 26, 27 en 33 zijn vrije uitgangen zonder bootfunctie, dus geschikt voor pwm.
 * C1 (470 µF) over VM, vlak bij de DRV8833, dempt de stroompieken van de motoren.
-* **Batterij**: 1x 21700 Li-ion cel in een houder, zonder beveiliging of lader in de robot (zie [bill of materials](../../bill%20of%20materials/readme.md)). De batterij gaat lang mee, maar voor de veiligheid meet om de 10min de spanning van de batterij met een externe multiemeter. Neem de cel voor het opladen uit de houder en laad hem op met een geschikte lipo-lader.
+* **Batterij**: 1x 21700 Li-ion cel in een houder, zonder beveiliging of lader in de robot (zie [bill of materials](../../bill%20of%20materials/readme.md)). De batterij gaat lang mee, maar voor de veiligheid meet om de 10min de spanning van de batterij met een externe multiemeter zodat hij nooit onder de 2.5V komt. Neem de cel voor het opladen uit de houder en laad hem op met een geschikte lipo-lader.
