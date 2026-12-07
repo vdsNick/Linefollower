@@ -16,13 +16,13 @@ datasheets of the components used in this project
 | component | parameter | waarde | in dit ontwerp |
 |---|---|---|---|
 | ESP32 | logica / GPIO | 3,3V, **niet 5V-tolerant** | sensor-TX moet 3,3V zijn (anders spanningsdeler) |
-| ESP32 | strapping pins | GPIO0, 2, 5, 12, 15 | GPIO0 = BOOT-knop (niet indrukken bij opstarten), motoren op 25/26/27/33 ✔ |
-| ESP32 | LEDC pwm | tot 40 MHz, 1..20 bit | 20 kHz, 8 bit ✔ |
-| ESP32 DevKit | VIN / 5V | 5V via USB of pin | 5,0V van step-up A (MT3608) ✔ |
-| ESP32 | stroom | ± 80 mA, pieken ± 250 mA (WiFi zenden) | step-up A levert ruim genoeg ✔ |
-| DRV8833 | VM | 2,7..10,8V | 6,0V van step-up B (MT3608) ✔ |
-| DRV8833 | stroom per kanaal | 1,5A RMS (2A piek) | N20 ✔ |
-| DRV8833 | RDSon (high + low side) | 360 mΩ | weinig verlies ✔ |
-| MT3608 | VIN | 2..24V | 3,0..4,2V ✔ |
-| MT3608 | max. schakelstroom | 2A (piek) | 5V-belasting ± 0,4A (step-up A) ✔ |
+| ESP32 | strapping pins | GPIO0, 2, 5, 12, 15 | GPIO0 = BOOT-knop (niet indrukken bij opstarten), motoren op 25/26/27/33 (voldoet) |
+| ESP32 | LEDC pwm | tot 40 MHz, 1..20 bit | 20 kHz, 8 bit (voldoet) |
+| ESP32 DevKit | VIN / 5V | 5V via USB of pin | 5,0V van step-up A (MT3608) (voldoet) |
+| ESP32 | stroom | ± 80 mA, pieken ± 250 mA (WiFi zenden) | step-up A levert ruim genoeg (voldoet) |
+| DRV8833 | VM | 2,7..10,8V | 6,0V van step-up B (MT3608) (voldoet) |
+| DRV8833 | stroom per kanaal | 1,5A RMS (2A piek) | N20 (voldoet) |
+| DRV8833 | RDSon (high + low side) | 360 mΩ | weinig verlies (voldoet) |
+| MT3608 | VIN | 2..24V | 3,0..4,2V (voldoet) |
+| MT3608 | max. schakelstroom | 2A (piek) | 5V-belasting ± 0,4A (step-up A) (voldoet) |
 | EVE INR21700-40P | spanning / capaciteit | 2,5..4,2V, 4000 mAh | de batterij gaat lang genoeg mee en het is duidelijk zichtbaar wanneer ze te plat raakt |
