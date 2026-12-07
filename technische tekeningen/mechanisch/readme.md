@@ -22,7 +22,7 @@
 
 * bodemplaat: **60 x 104 x 4 mm**, met gaten voor bevestiging (zie tekening)
 * batterij: 21700 cel, 21 mm diameter x 70 mm lang. Ze ligt in de lengterichting op de plaat (de plaat is 60 mm breed)
-* wielen: Ø34 mm op N20-motoren van 800 rpm
+* wielen: Ø34 mm op N20-motoren van 1000 rpm
 * afstand wielas - sensor: ± 80 mm (streefwaarde, richtlijn leerpad 8 .. 12 cm)
 * massa: ± 190 g (schatting)
 
