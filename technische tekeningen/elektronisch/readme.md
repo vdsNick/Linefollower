@@ -2,6 +2,7 @@
 
 * printout: [schema_planB.pdf](schema_planB.pdf)
 * origineel bestand: [schema_planB.svg](schema_planB.svg)
+* pcb (plan A): [pcb_planA](pcb_planA/readme.md), draagprint met Gerbers voor dit schema
 
 ![schema](../../images/schema_planB.png)
 
